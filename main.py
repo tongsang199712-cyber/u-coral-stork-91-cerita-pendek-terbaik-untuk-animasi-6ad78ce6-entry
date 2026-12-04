@@ -14,7 +14,7 @@ Years later the station closes. Mara, grown, packs the jars away — and drops h
 
 She understands at last. He never said goodbye at all. It was a promise, waiting all these years to be kept.
 
-That night she sets every jar along the platform edge, and the whole town comes to watch them burn brighter than the station lamps."""
+That night she sets every jar along the platform edge, and the whole town comes to watch them shine brighter than the station lamps."""
 
 OUTPUT_DIR = "/output"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
